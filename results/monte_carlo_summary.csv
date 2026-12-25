@@ -1,0 +1,6 @@
+eve_probability,trials,mean_qber_percent,std_qber_percent,mean_errors,mean_sifted_length,detection_frequency
+0.0,20,0.0,0.0,0.0,201.45,0.0
+0.25,20,7.4237,3.5534,11.75,201.45,0.2
+0.5,20,14.1451,5.0881,24.8,201.45,0.7
+0.75,20,20.9434,5.4173,38.05,201.45,1.0
+1.0,20,26.7778,5.7892,49.6,201.45,1.0

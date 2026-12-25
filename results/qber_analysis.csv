@@ -1,0 +1,6 @@
+scenario,checked_bits,matching_bits,mismatching_bits,qber_percent,threshold_percent,secure,verdict
+No Eve | Ideal,249,249,0,0.0,11.0,True,ACCEPTED – no eavesdropper detected by the sample test
+Eve 100% | Ideal,249,179,70,28.112,11.0,False,"REJECTED – QBER above threshold, key discarded"
+Eve 50% | Ideal,249,215,34,13.655,11.0,False,"REJECTED – QBER above threshold, key discarded"
+No Eve | Noisy,249,237,12,4.819,11.0,True,ACCEPTED – no eavesdropper detected by the sample test
+Eve 100% | Noisy,249,181,68,27.309,11.0,False,"REJECTED – QBER above threshold, key discarded"

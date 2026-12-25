@@ -1,0 +1,71 @@
+GITHUB INSTRUCTIONS
+===================
+
+Project: BB84 Quantum Key Distribution and Eavesdropper Detection Simulator
+
+These steps publish the project to GitHub so the repository link can be pasted
+into the internship submission form.
+
+1. INSTALL GIT (if not already installed)
+-----------------------------------------
+Download from https://git-scm.com/downloads and confirm with:
+    git --version
+
+2. CONFIGURE GIT (once per machine)
+-----------------------------------
+    git config --global user.name  "Your Name"
+    git config --global user.email "you@example.com"
+
+3. INITIALISE THE REPOSITORY
+----------------------------
+Open a terminal in the project folder:
+
+    cd "c:\Users\kanch\OneDrive\Desktop\Quantum Computing 1M1B Project\BB84_Quantum_Key_Distribution_Project"
+    git init
+    git add .
+    git commit -m "BB84 QKD and eavesdropper detection simulator (1M1B Project 8)"
+
+Note: the .gitignore file already excludes __pycache__/, .pytest_cache/, .venv/
+and the temporary .pw/ browser profile, so those are not committed.
+
+4. CREATE A GITHUB REPOSITORY
+-----------------------------
+* Sign in at https://github.com and click "New repository".
+* Name it, e.g., "bb84-quantum-key-distribution".
+* Choose Public (recommended for the internship submission).
+* Do NOT initialise with a README (one already exists here).
+
+5. CONNECT AND PUSH
+-------------------
+Replace <your-username> and <repo-name> below:
+
+    git branch -M main
+    git remote add origin https://github.com/<your-username>/<repo-name>.git
+    git push -u origin main
+
+6. PASTE THE LINK
+-----------------
+Copy the repository URL (https://github.com/<your-username>/<repo-name>) into the
+internship submission Google Form.
+
+7. RE-EXPORT THE PDF AFTER EDITING THE REPORT (optional)
+--------------------------------------------------------
+If you filled in [STUDENT NAME] etc. in Project_Report.docx, regenerate the PDF
+from Windows PowerShell (Microsoft Word required):
+
+    $src = "Project_Report.docx"
+    $dst = "Project_Report.pdf"
+    $word = New-Object -ComObject Word.Application
+    $word.Visible = $false
+    $doc = $word.Documents.Open((Resolve-Path $src).Path, $false, $true)
+    $doc.SaveAs([ref](Join-Path (Get-Location) $dst), [ref]17)  # 17 = wdFormatPDF
+    $doc.Close($false); $word.Quit()
+
+8. TROUBLESHOOTING
+------------------
+* If "git" is not recognised, reopen the terminal after installing Git.
+* If push prompts for credentials, use a GitHub Personal Access Token (Classic or
+  Fine-grained) with "repo" scope as the password, or install the GitHub CLI
+  ("gh auth login").
+* If large files warning appears, confirm .pw/ and .venv/ are not staged
+  (git status should not list them).

@@ -1,0 +1,45 @@
+INTERNSHIP FEEDBACK
+===================
+
+Project: BB84 Quantum Key Distribution and Eavesdropper Detection Simulator
+Intern: [STUDENT NAME]
+Email : [INTERNSHIP EMAIL]
+College: [COLLEGE NAME]
+
+What I learned
+--------------
+* The core ideas of quantum computing: superposition, measurement, and the
+  no-cloning theorem - and how they combine in the BB84 protocol.
+* How to build and execute real quantum circuits with Qiskit and the Qiskit Aer
+  simulator, including mid-circuit measurement and classically conditioned gates.
+* How a quantum protocol provides not just secrecy but also eavesdropper
+  detection, and why the Quantum Bit Error Rate is the key security metric.
+* Practical software engineering: structuring a multi-module Python project,
+  writing automated tests with pytest, and building an interactive dashboard with
+  Streamlit.
+
+What worked well
+----------------
+* The hands-on, project-based format made abstract quantum concepts concrete.
+* Reproducing the ~25% QBER signature of a full intercept-and-resend attack was a
+  clear, satisfying confirmation that the simulation matched theory.
+
+Challenges
+----------
+* Initially, some of the maths behind basis sifting and the QBER estimate was
+  difficult; building the simulation step by step helped a lot.
+* Managing the dependencies (Qiskit and its extras) and keeping results
+  reproducible required care with random seeds.
+
+Suggestions
+-----------
+* Additional guided examples for noise modelling and privacy amplification could
+  help extend the project further.
+* A short module on real optical QKD hardware would nicely complement the
+  simulation work.
+
+Overall
+-------
+The internship provided a strong, practical introduction to quantum computing and
+quantum-safe communication. I feel much more confident applying Qiskit to new
+problems and explaining quantum cryptography to others.

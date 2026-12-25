@@ -1,0 +1,29 @@
+TARGET USERS
+===========
+
+Project: BB84 Quantum Key Distribution and Eavesdropper Detection Simulator
+
+Primary audience
+----------------
+1. Students and beginners learning quantum computing and quantum cryptography.
+   The simulator turns abstract ideas (qubits, bases, measurement disturbance,
+   no-cloning) into something that can be run and observed.
+
+2. Educators and instructors who need a ready-to-run demonstration of BB84 for a
+   class, workshop or lab, with pre-generated charts and a slide deck.
+
+3. Aspiring quantum-software developers who want a worked example of building
+   quantum circuits with Qiskit and executing them on the Aer simulator.
+
+Secondary audience
+------------------
+4. Cybersecurity enthusiasts interested in how quantum key distribution detects
+   eavesdropping and why it is relevant to post-quantum security.
+
+5. Reviewers/evaluators of the 1M1B Quantum Computing Virtual Internship who
+   need a self-contained, reproducible project with clear evidence of results.
+
+Prerequisites
+-------------
+* Basic Python knowledge (helpful but not required to run the dashboard).
+* No prior quantum-physics background - the dashboard explains the concepts.

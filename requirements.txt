@@ -1,0 +1,33 @@
+# ---------------------------------------------------------------------------
+# BB84 Quantum Key Distribution and Eavesdropper Detection Simulator
+# Tested dependency versions (Python 3.11)
+# ---------------------------------------------------------------------------
+
+# Quantum computing
+qiskit==2.6.3
+qiskit-aer==0.18.4
+pylatexenc==2.11          # required by the Qiskit Matplotlib circuit drawer
+
+# Data processing
+numpy==2.4.6
+pandas==2.3.3
+
+# Visualisation
+matplotlib==3.11.2
+plotly==7.1.0
+
+# Interactive application
+streamlit==1.67.0
+
+# Testing
+pytest==9.2.0
+
+# Document generation (PPT / Word report)
+python-pptx==1.0.2
+python-docx==1.2.0
+
+# Notebook
+jupyter
+nbformat
+nbconvert
+ipykernel

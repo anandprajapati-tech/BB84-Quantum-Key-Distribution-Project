@@ -1,0 +1,6 @@
+eve_probability,eve_intercepted_count,eve_actual_rate,sifted_length,errors_in_sifted,full_key_qber_percent,sample_qber_percent,secure
+0.0,0,0.0,996,0,0.0,0.0,True
+0.25,482,0.241,976,45,4.611,4.508,True
+0.5,1023,0.5115,1018,149,14.637,11.417,False
+0.75,1508,0.754,996,196,19.679,18.072,False
+1.0,2000,1.0,1007,289,28.699,28.968,False

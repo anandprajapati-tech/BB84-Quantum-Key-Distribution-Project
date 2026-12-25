@@ -1,0 +1,71 @@
+DETAILED SOLUTION
+=================
+
+Project: BB84 Quantum Key Distribution and Eavesdropper Detection Simulator
+
+1. OVERVIEW
+------------
+A complete, executable simulation of the BB84 quantum key distribution protocol,
+built with Python and Qiskit/Qiskit-Aer. It prepares real quantum circuits, models
+an intercept-and-resend eavesdropper, sifts the keys, estimates the Quantum Bit
+Error Rate (QBER), and uses the surviving key for a one-time-pad encryption demo.
+
+2. QUANTUM METHODOLOGY
+----------------------
+* Encoding. For each bit Alice randomly chooses the Z basis ({|0>,|1>}) or the
+  X basis ({|+>,|->}):
+    Z basis : bit 0 -> |0>          bit 1 -> X |0> = |1>
+    X basis : bit 0 -> H |0> = |+>  bit 1 -> X then H = |->
+* Transmission. Each qubit is sent to Bob. With probability p, Eve performs an
+  intercept-and-resend attack: she measures the qubit in a randomly chosen basis
+  (mid-circuit measurement), then re-prepares a fresh qubit in her basis and
+  forwards it. This is implemented in Qiskit using measurement, reset and a
+  classically conditioned (if_test) re-preparation.
+* Measurement. Bob randomly chooses a basis for each qubit and measures.
+* Sifting. Alice and Bob publicly compare bases and keep only the positions where
+  the bases match (about 50% of the qubits). The kept bits form the sifted key.
+* Verification. A random public sample of the sifted key is compared to estimate
+  the QBER. If the QBER exceeds the security threshold (11%), the key is rejected.
+
+3. WHY THE ATTACK IS DETECTED
+-----------------------------
+When Eve measures in the wrong basis she collapses the qubit into a state that no
+longer matches what Alice sent. Even when Bob later uses the correct basis, his
+result is correct only about half of the time. Averaged over all cases, a full
+intercept-and-resend attack drives the QBER toward 25%, which is far above the 11%
+threshold - so the eavesdropper is detected.
+
+4. IMPLEMENTATION (MODULES)
+---------------------------
+* config.py            - central parameters, paths and the QBER threshold.
+* quantum_circuits.py  - Qiskit circuit builders (encoding, measurement, Eve).
+* alice.py / bob.py    - the two honest parties.
+* eve.py               - eavesdropper interception planning and basis choice.
+* basis_sifting.py     - classical basis comparison / sifting.
+* qber_analysis.py     - public-sample verification and QBER computation.
+* quantum_simulation.py- Aer execution, optional noise model, Monte-Carlo runs.
+* bb84_protocol.py     - high-level orchestration of a full run.
+* otp_encryption.py    - one-time-pad encryption/decryption demonstration.
+* data_analysis.py     - pandas DataFrames and CSV/JSON export.
+* visualization.py     - Matplotlib + Plotly charts.
+* main.py              - command-line experiment suite (generates all results).
+* app.py               - 12-page interactive Streamlit dashboard.
+
+5. RESULTS (from an executed run)
+---------------------------------
+* No eavesdropper, ideal channel  : QBER = 0.00%   -> key accepted.
+* Full eavesdropper, ideal channel: QBER ~ 25-27%  -> key rejected.
+* Interception sweep (0 -> 100%)  : QBER rises monotonically 0% -> ~25%.
+* Noisy channel without Eve       : small QBER (~4%) -> key still accepted.
+* One-time-pad demo               : decryption reproduces the original message.
+
+6. TECHNOLOGIES
+---------------
+Python 3.11, Qiskit 2.6.3, Qiskit-Aer 0.18.4, NumPy, pandas, Matplotlib,
+Plotly, Streamlit, pytest, python-docx, python-pptx, Jupyter.
+
+7. DELIVERABLES
+---------------
+Working source code, executed Jupyter notebook, Streamlit application, quantum
+circuits, charts, DOCX + PDF report, PowerPoint presentation, testing report,
+screenshots, and this submission package.

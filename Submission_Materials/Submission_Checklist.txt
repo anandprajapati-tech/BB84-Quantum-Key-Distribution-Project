@@ -1,0 +1,68 @@
+SUBMISSION CHECKLIST
+====================
+
+Project: BB84 Quantum Key Distribution and Eavesdropper Detection Simulator
+
+Before submitting, complete the following steps.
+
+A. Fill in personal details (placeholders currently used)
+----------------------------------------------------------
+[ ] Replace [STUDENT NAME]        in Project_Report.docx / .pdf, the notebook,
+                                  the presentation and this folder's feedback file.
+[ ] Replace [INTERNSHIP EMAIL]    in the same locations.
+[ ] Replace [COLLEGE NAME]        in the same locations.
+    Tip: after editing the DOCX, re-export the PDF (Word: Save As -> PDF, or run
+    the conversion command listed in GitHub_Instructions.txt).
+
+B. Verify the project runs
+--------------------------
+[ ] Create a clean Python 3.11 environment and run:
+        pip install -r requirements.txt
+[ ] Run the experiment suite:
+        python main.py
+[ ] Run the tests (expect 56 passed):
+        python -m pytest tests -v
+[ ] Launch the dashboard:
+        python -m streamlit run app.py
+[ ] Open the notebook and confirm it executes top-to-bottom.
+
+C. Confirm deliverable files are present
+----------------------------------------
+[ ] Working Python source code (all .py modules)
+[ ] Executed Jupyter notebook: Quantum_BB84_Project.ipynb
+[ ] Streamlit application: app.py
+[ ] Qiskit simulation: quantum_circuits.py + quantum_simulation.py
+[ ] Results / charts / circuit diagrams: results/ and assets/
+[ ] Report (Word): Project_Report.docx
+[ ] Report (PDF) : Project_Report.pdf
+[ ] Presentation : Project_Presentation.pptx
+[ ] README.md
+[ ] requirements.txt
+[ ] Testing report: TESTING_REPORT.md
+[ ] Screenshots  : screenshots/ (12 dashboard images)
+[ ] AI usage disclosure: AI_USAGE_DISCLOSURE.md
+[ ] LICENSE and .gitignore
+
+D. Google Form answers (copy from this folder)
+---------------------------------------------
+[ ] Problem Statement      -> Problem_Statement.txt
+[ ] Detailed Solution      -> Detailed_Solution.txt
+[ ] Target Users           -> Target_Users.txt
+[ ] Project Impact         -> Project_Impact.txt
+[ ] Internship Feedback    -> Internship_Feedback.txt
+[ ] GitHub repository link -> (after pushing, see GitHub_Instructions.txt)
+
+E. Upload
+---------
+[ ] Push the project to GitHub (public repository).
+[ ] Paste the repository URL into the submission Google Form.
+[ ] (Optional) Upload the PDF report and PPTX if the form requests files.
+
+NOTES
+-----
+* All numbers in the report, notebook and slides come from actually running the
+  code in this repository - none are invented.
+* The .pw/ folder (a temporary browser profile used only for taking screenshots)
+  is not part of the project and is excluded by .gitignore.
+* Personal placeholder fields are marked with square brackets so they are easy to
+  find with a document search.

@@ -1,0 +1,6 @@
+scenario,num_qubits,seed,eve_on,eve_probability,eve_actual_rate,noise_on,depolarizing_p,readout_error_p,sifted_length,sifting_ratio,errors_in_sifted,error_rate_in_sifted,checked_bits,mismatching_bits,qber_percent,threshold_percent,secure,final_key_length
+No Eve | Ideal,2000,42,False,0.0,0.0,False,0.02,0.02,996,0.498,0,0.0,249,0,0.0,11.0,True,747
+Eve 100% | Ideal,2000,42,True,1.0,1.0,False,0.02,0.02,996,0.498,258,0.259,249,70,28.112,11.0,False,747
+Eve 50% | Ideal,2000,42,True,0.5,0.4765,False,0.02,0.02,996,0.498,124,0.1245,249,34,13.655,11.0,False,747
+No Eve | Noisy,2000,42,False,0.0,0.0,True,0.02,0.02,996,0.498,41,0.0412,249,12,4.819,11.0,True,747
+Eve 100% | Noisy,2000,42,True,1.0,1.0,True,0.02,0.02,996,0.498,270,0.2711,249,68,27.309,11.0,False,747

@@ -1,0 +1,29 @@
+PROBLEM STATEMENT
+=================
+
+Project: BB84 Quantum Key Distribution and Eavesdropper Detection Simulator
+Context: 1M1B Quantum Computing Virtual Internship - Handbook Project 8 (Beginner)
+
+Modern digital communication depends on exchanging a shared secret key over a
+public channel. Traditional key-exchange methods (for example RSA or
+Diffie-Hellman) rely on mathematical problems believed to be hard for classical
+computers. A sufficiently large future quantum computer running Shor's algorithm
+could break these methods, so long-term secrets encrypted today may later be
+decrypted.
+
+A second, equally important concern is active eavesdropping. Even if two parties
+could agree on a key, an adversary could silently intercept the communication and
+learn the key without being noticed - a "silent interception" problem.
+
+The problem addressed by this project is therefore twofold:
+
+1. How can two parties (Alice and Bob) agree on a secret key using quantum
+   mechanics rather than computational assumptions?
+2. How can they detect, with high confidence, whether an eavesdropper (Eve) has
+   intercepted their communication?
+
+The BB84 protocol (Bennett & Brassard, 1984) answers both questions by encoding
+each bit in one of two non-orthogonal bases and exploiting the fact that any
+measurement of an unknown quantum state disturbs it. This project builds a real,
+executable simulation of BB84 with Qiskit to demonstrate and quantify that
+behaviour.

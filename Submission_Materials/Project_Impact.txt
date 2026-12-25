@@ -1,0 +1,39 @@
+PROJECT IMPACT
+==============
+
+Project: BB84 Quantum Key Distribution and Eavesdropper Detection Simulator
+
+Educational impact
+------------------
+* Makes a core quantum-cryptography protocol (BB84) concrete and interactive.
+  Learners can change the number of qubits, the eavesdropper's interception rate
+  and the noise level, and immediately see the effect on the QBER.
+* Demonstrates two fundamental quantum principles in practice: the no-cloning
+  theorem and measurement disturbance.
+
+Technical impact
+----------------
+* Provides a reproducible, tested reference implementation of BB84 on real Qiskit
+  circuits (intercept-and-resend attack using mid-circuit measurement, reset and
+  classically conditioned re-preparation).
+* Quantifies the security signature of eavesdropping: the QBER rises from ~0% to
+  ~25% as interception increases, confirming that a full attack is reliably
+  detected against an 11% threshold.
+* Shows how a noisy channel (depolarizing + readout error) raises the QBER even
+  without an attacker - an important real-world consideration.
+
+Societal / security relevance
+-----------------------------
+* Highlights why "harvest-now, decrypt-later" threats make quantum-safe key
+  exchange important, and how QKD offers eavesdropper detection rather than only
+  computational security.
+* Accessible to students with no prior physics background, supporting wider
+  quantum-literacy goals.
+
+Limitations (honest scope)
+--------------------------
+* This is an educational simulator, not a real optical QKD system; it models the
+  protocol logic and ideal/parameterized noise rather than hardware imperfections
+  such as detector dark counts or photon loss beyond the simple model used here.
+* The security threshold (11%) is the standard BB84 estimate and is used for
+  teaching; production systems add error correction and privacy amplification.
